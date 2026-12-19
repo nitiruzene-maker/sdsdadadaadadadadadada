@@ -1,0 +1,2 @@
+Os PNGs enviados no simulador já foram copiados para esta pasta.
+Para trocar outros, coloque arquivos PNG com nomes em minúsculo (ex: drac_idle_1.png, bg_room_day.png).
